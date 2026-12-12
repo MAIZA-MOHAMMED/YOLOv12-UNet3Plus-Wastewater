@@ -21,10 +21,10 @@ Treatment outcomes in the manuscript are surrogate-model projections, not plant 
 
 | Folder | Content |
 |---|---|
-| `configs/` | Settings listed in the manuscript (unknown values are `null`) |
-| `data/` | Data description and partition manifest template (no plant data) |
+| `configs/` | Settings listed in the manuscript  |
+| `data/` | Data description and partition manifest template  |
 | `notebooks/` | Recomputes the statistical comparison |
-| `results/` | Summary values copied from the manuscript (not per-seed outputs) |
+| `results/` | Summary values copied from the manuscript  |
 | `src/` | Interaction bridge, recommendation module, metrics, perturbations, statistics |
 
 ## Use
