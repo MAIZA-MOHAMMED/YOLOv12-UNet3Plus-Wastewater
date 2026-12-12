@@ -1,0 +1,6 @@
+variant,map50_mean,map50_sd,iou_mean,iou_sd
+full,93.2,0.35,92.4,0.30
+reverse_only,93.1,0.36,91.1,0.34
+forward_only,92.1,0.38,92.4,0.31
+concat,92.4,0.37,91.8,0.35
+parallel,93.0,0.37,92.3,0.31

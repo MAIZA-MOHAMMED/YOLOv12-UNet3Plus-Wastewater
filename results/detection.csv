@@ -1,1 +1,5 @@
-
+model,map50_mean,map50_sd,small_recall_mean,small_recall_sd,time_ms
+YOLOv5,82.3,0.65,65.7,0.82,27.0
+YOLOv8,86.1,0.52,71.2,0.74,22.8
+YOLOv11,91.5,0.44,79.4,0.58,19.2
+YOLOv12,93.2,0.35,83.7,0.38,16.8

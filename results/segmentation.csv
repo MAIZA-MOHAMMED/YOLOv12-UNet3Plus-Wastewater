@@ -1,0 +1,5 @@
+model,iou_mean,iou_sd,time_ms
+U-Net,78.6,0.72,12.5
+Attention U-Net,83.2,0.61,14.2
+U-Net++,89.7,0.42,10.8
+U-Net 3+,92.4,0.30,8.4
