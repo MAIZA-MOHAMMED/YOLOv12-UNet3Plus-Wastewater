@@ -1,0 +1,14 @@
+gamma_init: 0.1          # learnable
+beta: 0.1                # fixed
+mlp: [128, 64, 32, 4]
+epochs: 200
+optimizer: Adam
+lr: 0.001
+batch_size: 64
+patience: 20
+ranges:
+  coagulant_mg_l: [5, 80]
+  aeration_m3_min: [0.5, 12]
+  recirculation_pct: null   # to be completed by the authors
+  hrt_h: null               # to be completed by the authors
+ramp_limits: [10, 1.5, 5, 0.5]
