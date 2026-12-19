@@ -29,10 +29,6 @@ pip install -r requirements.txt
 python -m src.stats
 ```
 
-## Data availability
-
-The images and SCADA records are confidential under agreements with the participating facilities and are not publicly available.
-
 ## License
 
 CC BY 4.0 (see `LICENSE`).
