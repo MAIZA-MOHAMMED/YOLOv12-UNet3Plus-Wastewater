@@ -2,9 +2,6 @@
 
 **Authors:** Chahira Cherif, Mohammed Maiza, Samira Chouraqui, Mustapha Kamel Abdi, Adeel Ahmad, Abdelmalik Taleb-Ahmed
 
-**Status:** manuscript under revision (Babylonian Journal of Machine Learning).
-
-> **About this code.** This is a reference implementation written from the manuscript's equations and settings. It is **not yet verified against the code that produced the reported results**, and it does not include the YOLOv12 or U-Net 3+ networks, their training loop, trained weights or the surrogate model.
 
 ## Summary
 
