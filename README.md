@@ -1,6 +1,6 @@
 # A Controlled Evaluation of Bidirectional YOLOv12–U-Net 3+ Interaction for Perception-Driven Parameter Recommendation in Chemical Wastewater Treatment
 
-**Authors:** Chahira Cherif, Mohammed Maiza, Samira Chouraqui, Mustapha Kamel Abdi, Adeel Ahmad, Abdelmalik Taleb-Ahmed
+**Authors:** Chahira CHERIF, Mohammed MAIZA, Samira CHOURAQUI, Mustapha Kamel ABDI, Adeel AHMAD, Abdelmalik TALEB-AHMED
 
 
 ## Summary
