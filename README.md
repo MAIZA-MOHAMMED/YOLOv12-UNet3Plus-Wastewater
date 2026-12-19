@@ -5,8 +5,7 @@
 
 ## Summary
 
-The study tests a bidirectional bridge between a detector and a segmentation network. The data give **insufficient evidence that the bridge is better than running the two networks in parallel**.
-
+The study tests a bidirectional bridge between a detector and a segmentation network. 
 | Full vs. parallel | Difference (pp) | 95% CI | p |
 |---|---|---|---|
 | mAP@0.5 | +0.2 | [-0.14, 0.54] | 0.46 (Holm) |
