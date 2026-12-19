@@ -13,4 +13,4 @@
 Detection classes: suspended aggregates, oil droplets, foam patches, biofilm fragments, flocculent particles.
 Segmentation classes: water, foam, sludge, aeration, structure.
 
-`partition_manifest_template.csv` has column names only. Fill it with anonymized identifiers.
+`partition_manifest_template.csv` has column names only. 
