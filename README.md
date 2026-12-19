@@ -12,8 +12,6 @@ The study tests a bidirectional bridge between a detector and a segmentation net
 | mAP@0.5 | +0.2 | [-0.14, 0.54] | 0.46 (Holm) |
 | Segmentation IoU | +0.1 | [-0.19, 0.39] | 0.47 (Holm) |
 
-Treatment outcomes in the manuscript are surrogate-model projections, not plant measurements.
-
 ## Structure
 
 | Folder | Content |
